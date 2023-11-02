@@ -62,6 +62,7 @@ Furthermore, there is now an acceleration ramp in 4 stages,
 ### Digital Handthrottle
  Digital hand throttle, without further ado, only has a decorative function - but together with
  eg RealismAddon_rpmAnimSpeeds(not a public mod until now) is then used to control the hydraulic and PTO performance, among other things.
+ There is a special feature of the HST.
 
 
 ### Auto Diffs (VCA or EV requied)
@@ -140,6 +141,7 @@ sprich 50% Pedalweg entspricht bei max 12 km/h, 6 km/h.
 
 ### Digitales Handgas
  Digitales Handgas, hat ohne weiteres nur eine Deko Funktion - jedoch zusammen mit z.B. RealismAddon_rpmAnimSpeeds(bisher kein öffentlicher Mod) wird damit dann u.a. die Hydraulik- und PTO-Leistung gesteuert.
+ Eine Besonderheit gibt es beim HST.
 
 
 ### Auto Diffs (VCA oder EV benötigt)
@@ -148,3 +150,15 @@ sprich 50% Pedalweg entspricht bei max 12 km/h, 6 km/h.
  In einer modernen CVT-Konfiguration ist der Allradantrieb permanent aktiv und regelt sich selbst. Lediglich die Achsdifferenzialsperre-Automatik können Sie aktivieren.
 
 ### Hydrostate HST
+Ist ein Fahrzeug als HST konfiguriert, so gibt es zwei hydraulische Antriebsarten die durch die ehemals Fahrbereiche 1 & 2 gewechselt werden können.
+Hier sollte entschieden werden, welche Art das Fahzeug besitzt - ein Fahrzeug kann in der Realität nicht beide haben. 
+- **2** ist die neuere Variante, die noch viele viele andere Variationen, je nach Hersteller bietet - auf alle gehe ich jedoch nicht ein.
+ Hier gibt es neben einer Bremse meistens nur ein Fahrpedal anstatt zwei. Zudem gibt es einen Joystik oder ähnliches, mit dem man Vor, Zurück ggf. Neutral einstellen kann. Betätigt man das Fahrpedal, regelt sich die Motordrehzahl automatisch und das Fehrzeug beschleunigt auf die prozentuele Betätigung des Pedals. 
+
+- **1** ist der klassische HST, bei dem das Fußpedal meistens wie eine Wippe aufgebaut ist oder es gibt zwei Pedale links & rechts, jeweils für Rückwärts & Vorwärts.
+Betätigt man das Pedal für eine Fahrtrichtung, bewegt sich das Fahrzeug prozentual des Pedals - Die Motordrehzahl bleibt jedoch unverändert (Standgas).
+Das führt dazu, das die maximale Geschwindigkeit nicht erreicht wird. Dazu muß das Handgas genutzt werden. Bei 100% Handgas lässt sich die Fahrgeschwindigkeit immer noch prozentual bedienen, da es ein Hydraulischer Antrieb ist.
+
+Antriebs-Merkmale: Entweder sind Hydromotoren direkt an / hinter den Rädern
+oder es gibt ein HST Getriebe, welches dann meistens auch mit einer Kardanwelle die AWD Versorgung übernimmt. Letzteres ist eher die neuere Variante.
+Bei AWD der älteren Generation werden, besonders bei Knicklenkern, je vorne und hinten ein hydraulisches Getriebe eingesetzt.
