@@ -1,10 +1,10 @@
 # Damage and Heat System
 ### Engine too cold
-- engine is under 65°C to cold for full throttle, max less than maxRpm : 1,5 
+- engine is under 65°C to cold for full throttle, max less than maxRpm : 1,5 \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
 
 ### High Pressure going heat up
-- CVT transmission warning temperature, there is high pressue in there, at < 50 & load and < 50% throttle or stop driving, it will disable when it's cooldown enough.
+- CVT transmission warning temperature, there is high pressue in there, at < 50 & load and < 50% throttle or stop driving, it will disable when it's cooldown enough. \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/ee0253ac-e5f6-4cb3-a4c8-051e15a01252)
 
 ### Could damage warning
