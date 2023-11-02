@@ -162,3 +162,4 @@ Das führt dazu, das die maximale Geschwindigkeit nicht erreicht wird. Dazu muß
 Antriebs-Merkmale: Entweder sind Hydromotoren direkt an / hinter den Rädern
 oder es gibt ein HST Getriebe, welches dann meistens auch mit einer Kardanwelle(wenn AWD vorhanden) die AWD Versorgung übernimmt. Letzteres ist eher die neuere Variante.
 Bei AWD der älteren Generation werden, besonders bei Knicklenkern, je vorne und hinten ein hydraulisches Getriebe eingesetzt.
+Desweiteren wird der Frontlader bei Radlader abhänging vom Handgas in der Leistung
