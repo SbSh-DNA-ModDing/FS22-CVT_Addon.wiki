@@ -1,4 +1,7 @@
-# Damage and Heat System
+[zu deutsch springen](#deutsch)
+# english
+
+## Damage and Heat System
 ### Engine too cold
 - engine is under 65°C to cold for full throttle, max less than maxRpm : 1,5 \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
@@ -67,5 +70,81 @@ Furthermore, there is now an acceleration ramp in 4 stages,
  In a modern CVT config, the awd will active permanently and control by self. Just the Axle Difflock Automatic you can activate.
 
 ### Hydrostate HST
- 
 
+
+
+
+
+
+
+
+
+# deutsch
+## Schaden und Überhitz System
+### Motor zu kalt
+- Motor ist unter 65 °C zu kalt für Vollgas, max. weniger als U/min : 1,5 \
+  ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
+
+### Hoher Druck im Triebsatz, heizt sich auf
+- Warntemperatur, es herrscht hoher Druck, bei < 50 % Last und < 50 % Gas oder wenn Sie mit der Fahrt aufhören, wird es deaktiviert, wenn die Abkühlung ausreichend ist. \
+  ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/ee0253ac-e5f6-4cb3-a4c8-051e15a01252)
+
+### Warnung: Könnte beschädigt werden
+- Oben eine Warnanzeige, die Sie darauf hinweist, dass die aktuelle Beschleunigungs-Rampe Schaden anrichten könnte \
+  ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/e6b4b1d8-5c12-422e-87f4-b03aeff77d00)
+
+### Kritische Hitze
+- Rot ist die kritische Temperaturwarnung. \
+  ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/02c28277-ebd2-4912-a3a8-4f1beb7a78ae)
+
+### Kritischer Schaden
+- Anzeige für kritischen Schaden.  Jetzt hat es einen kleinen oder großen Schaden erlitten.  Die Lampe zurück setzen: lassen Sie den Motor abkühlen und schalten Sie den Motor aus und wieder ein.  War der Schaden zu groß und während die Lampe leuchtet, fährt die Getriebeelektronik in den Sicherheitsmodus, sodass die Beschleunigung und die Höchstgeschwindigkeit reduziert werden.  Wenn das Aus-/Einschalten die Lampe nicht deaktiviert, reparieren Sie zuerst die Schäden, lassen Sie sie abkühlen und schalten Sie den Motor aus und wieder an. \
+  ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/80c46d4a-2af0-4baa-a6e0-37a44a077f92)
+
+
+### Verschleiß
+- Schäden entstehen nicht sofort, der Verschleiß nimmt zunächst zu.  Wird ein bestimmtes Maß zusammen mit anderen Faktoren überschritten,
+ kommt es zu tatsächlichen Schäden bis hin zum Totalausfall.  In der Realität sind Reparaturen oder der Austausch des Getriebes extrem teuer – seien Sie also Vorsichtig. \
+
+
+- - - - - - - - [nach oben](#Damage-and-Heat-System) 
+
+
+# CVT Fahr-Einstellungen
+### Fahrbereiche
+Es gibt 2 Fahrstufen, II. ist für Straßenfahrten, Transport und leichte Arbeiten gedacht. Stufe I. eher für schwere Feldarbeiten und schwere Transporte.
+Hierbei wird auch die Maximalgeschwindigkeit reduziert und das Drehmoment sorgt vorallem beim anfahren für mehr Schub.
+Für jede Stufe ist eine Tastenbelegung zu vergeben. Das wechseln der Fahrbereiche sollte im Stillstand geschehen,
+da auch hier Schäden entstehen können. *Kleiner Tipp, wenn ihr die Gruppenschaltungs-Tasten für hoch/runter nutzt,
+könnt ihr die selben Tasten für die Fahrstufen verwenden.
+
+### Beschleunigungs-Rampen
+Desweiteren gibt es nun eine Beschleunigungsrampe in 4 Stufen,
+die mit einer Taste durchgeschaltet werden können. Hier werden das Anzugverhalten beim Beschleunigen und reduzieren der Fahrgeschwindigkeit beeinflusst.
+Sanft und mit Gefühl oder volle Power und ruppig. Mit schweren Geräten oder Anhänger,
+kann es zu hohen Drücken im Planetengetriebe kommen und es kann Schaden nehmen! Hier sollte die Beschleunigungsrampe auf 3 oder weniger eingestellt werden.
+Stufe 4 ist eher für Leerfahrten geeignet.
+In der leichten Feldarbeit kann man ruhig auf Fahrstufe 1 in der Beschleunigungsrampe 4 ziehen - Beispielsweise Scheibenegge, Flachgrubber.
+
+### Brems-Rampen
+ Um Komfortable Einstellungsmöglichkeiten nicht auszulasen, kann man ebenfalls noch die Bremsrampe verändern.
+Hierzu gibt es auch wieder eine Taste mit der in 5 Stufen umgeshaltet werden kann.
+Die Bremsrampe in unterschiedlichen Geschwindigkeitsstufen von 1 km/h(Standard)4, 8, 15 und 17 km/h bewirken,
+daß beim loslassen des Fahrpedals oder Fahrjoysticks die Motorbremswirkung ab der eingestellten Bremsrampe mit der Betriebsbremse unterstützt.
+Dies kann hilfreich bei Rangier- oder Frontladerarbeiten sein - oder einfach bei Stop&Go Straßenfahrten.
+
+### TMS Pedal Modus
+ Der TMS "Pedal" Modus, mit diesem kann man die Pedalauflösung kontrollieren. D.h. die maximale Geschwindigkeit des Pedals festlegen.
+Mit deaktiviertem Tempomat, stellt man dort die Stufen ein. Bsp. 1 könnte max 3 km/h sein. Dazu reagiert das Padal dann prozentual,
+sprich 50% Pedalweg entspricht bei max 12 km/h, 6 km/h.
+
+### Digitales Handgas
+ Digitales Handgas, hat ohne weiteres nur eine Deko Funktion - jedoch zusammen mit z.B. RealismAddon_rpmAnimSpeeds(bisher kein öffentlicher Mod) wird damit dann u.a. die Hydraulik- und PTO-Leistung gesteuert.
+
+
+### Auto Diffs (VCA oder EV benötigt)
+ Automatische Differenzialsperre je nach Lenkwinkel und Allradantrieb je nach Geschwindigkeit in Fahrstufe I. für Feldarbeiten
+ mit zusätzlicher automatischer Vorwahl in DL II. zu DL I.
+ In einer modernen CVT-Konfiguration ist der Allradantrieb permanent aktiv und regelt sich selbst. Lediglich die Achsdifferenzialsperre-Automatik können Sie aktivieren.
+
+### Hydrostate HST
