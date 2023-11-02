@@ -1,4 +1,4 @@
-# Damage_and_Heat_System
+# Damage and Heat System
 ### Engine too cold
 - engine is under 65°C to cold for full throttle, max less than maxRpm : 1,5 \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
