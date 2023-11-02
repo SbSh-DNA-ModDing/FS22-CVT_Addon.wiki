@@ -8,15 +8,15 @@
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/ee0253ac-e5f6-4cb3-a4c8-051e15a01252)
 
 ### Could damage warning
-- Above a warning indicator, that show you that the actual accRamp could do damage
+- Above a warning indicator, that show you that the actual accRamp could do damage \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/e6b4b1d8-5c12-422e-87f4-b03aeff77d00)
 
 ### Critical Heat
-- red is the critical temperature waning. 
+- red is the critical temperature waning. \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/02c28277-ebd2-4912-a3a8-4f1beb7a78ae)
 
 ### Damage
-- Critical Damage indicator. Now it has get a small or big damage. Reset the lamp, let it cool down and turn engine off and on. Was the damage to much and while the lamp is on, the transmission electronic drives in safemode, so the accelleration and max Speed are reduced. If turn off/on doesn't disable the lamp, repair, let it cool down and turn the engine off and on again.
+- Critical Damage indicator. Now it has get a small or big damage. Reset the lamp, let it cool down and turn engine off and on. Was the damage to much and while the lamp is on, the transmission electronic drives in safemode, so the accelleration and max Speed are reduced. If turn off/on doesn't disable the lamp, repair, let it cool down and turn the engine off and on again. \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/80c46d4a-2af0-4baa-a6e0-37a44a077f92)
 
 
