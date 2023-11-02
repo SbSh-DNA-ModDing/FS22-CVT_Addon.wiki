@@ -1,4 +1,4 @@
-# Damage and Heat System
+# Damage_and_Heat_System
 ### Engine too cold
 - engine is under 65°C to cold for full throttle, max less than maxRpm : 1,5 \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
@@ -24,7 +24,7 @@
 - Damage does not occur immediately, wear and tear increases first.  If a certain level is exceeded together with other factors, actual damage occurs, even total failure.  In reality, repairs of the gearbox or replacement are extremely expensive - so be careful. \
 
 
-- - - - - - - - [Go to Top](#Damage) 
+- - - - - - - - [Go to Top](#Damage_and_Heat_System) 
 
 
 # Gearbox Settings
