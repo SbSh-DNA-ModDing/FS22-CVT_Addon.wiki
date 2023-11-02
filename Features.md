@@ -21,8 +21,10 @@
 
 
 ### Wear and Tear
-- Damage does not occur immediately, wear and tear increases first.  If a certain level is exceeded together with other factors, actual damage occurs, even total failure.  In reality, repairs of the gearbox or replacement are extremely expensive - so be careful.
+- Damage does not occur immediately, wear and tear increases first.  If a certain level is exceeded together with other factors, actual damage occurs, even total failure.  In reality, repairs of the gearbox or replacement are extremely expensive - so be careful. \
 
+
+- - - - - - - - [Go to Top](#Damage) 
 
 
 # Gearbox Settings
