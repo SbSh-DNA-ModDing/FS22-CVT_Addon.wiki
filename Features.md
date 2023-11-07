@@ -4,6 +4,8 @@
 ## Damage and Heat System
 ### Engine too cold
 - engine is under 65°C to cold for full throttle, max less than maxRpm : 1,5 \
+  Be careful, engine speeds that are too high when the engine is cold increase wear drastically.  \
+   Warm up by slightly accelerating or driving slowly without increasing the speed. \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
 
 ### High Pressure going heat up
@@ -31,47 +33,74 @@
 
 
 # Gearbox Settings
+### Start the motor
+ In the case of continuously variable vehicles, the clutch must be pressed, which must be assigned separately - i.e. the same input as the normal clutch.
+ In hydrostatic configuration, when VCA is active, the handbrake must be pulled in order to start the engine.
+ In addition, the hand throttle must not be pulled up, it must be at 0.
+
 ### Driving Level
-There are 2 driving levels, II. is intended for road travel, transport and light work.  Stage I. Rather for heavy field work and heavy transport.
- The maximum speed is also reduced here and the torque provides more thrust, especially when starting.
- A key assignment must be assigned for each level.  Changing the driving range should be done while stationary,
- since damage can also occur here.  *A little tip if you use the group switching buttons for up/down,
- you can use the same buttons for the speed levels.
+There are 2 driving levels, II. is intended for road travel, transport and light work.  Stage I. Rather for heavy field work and heavy transport. \
+ The maximum speed is also reduced here and the torque provides more thrust, especially when starting. \
+ A key assignment must be assigned for each level.  Changing the driving range should be done while stationary, \
+ since damage can also occur here.  *A little tip if you use the group switching buttons for up/down, \
+ you can use the same buttons for the speed levels. \
+A special feature of the "modern" configuration is that the driving ranges are regulated.
 
 ### Acceleration Ramps
-Furthermore, there is now an acceleration ramp in 4 stages,
- which can be switched through with a button.  Here the pull-in behavior when accelerating and reducing the driving speed are influenced.
- Gentle and with feeling or full power and rough.  With heavy equipment or trailers,
- This can lead to high pressures in the planetary gear and it can be damaged!  Here the acceleration ramp should be set to 3 or less.
- Level 4 is more suitable for empty runs.
- In light field work, you can easily pull on speed level 1 in acceleration ramp 4 - for example disc harrow, flat cultivator.
+Furthermore, there is now an acceleration ramp in 4 stages, \
+ which can be switched through with a button.  Here the pull-in behavior when accelerating and reducing the driving speed are influenced. \
+ Gentle and with feeling or full power and rough.  With heavy equipment or trailers, \
+ This can lead to high pressures in the planetary gear and it can be damaged!  Here the acceleration ramp should be set to 3 or less. \
+ Level 4 is more suitable for empty runs. \
+ In light field work, you can easily pull on speed level 1 in acceleration ramp 4 - for example disc harrow, flat cultivator. \
  Improper operation can lead to higher temperatures, pressures and even damage to the gearbox!
 
 ### Braking Ramps
- In order not to leave out the comfortable setting options, you can also change the braking ramp.
- There is also a button that can be used to switch between 5 levels.
- The braking ramp in different speed levels of 1 km/h (standard)4, 8, 15 and 17 km/h effect,
- that when the accelerator pedal or joystick is released, the engine braking effect is supported by the service brake from the set braking ramp.
- This can be helpful when maneuvering or front loader work - or simply when driving stop and go on the road.  Manually shifted transmissions are not affected.
+ In order not to leave out the comfortable setting options, you can also change the braking ramp. \
+ There is also a button that can be used to switch between 5 levels. \
+ The braking ramp in different speed levels of 1 km/h (standard)4, 8, 15 and 17 km/h effect, \
+ that when the accelerator pedal or joystick is released, the engine braking effect is supported by the service brake from the set braking ramp. \
+ This can be helpful when maneuvering or front loader work - or simply when driving stop and go on the road. \
+Manually shifted transmissions are not affected.
 
 ### TMS Pedal Mode
- The TMS "Pedal" mode, with this you can control the pedal resolution.  Ie set the maximum speed of the pedal.
- With the cruise control deactivated, you set the levels there.  E.g. 1 could be max 3 km/h.  The padal then reacts as a percentage,
+ The TMS "Pedal" mode, with this you can control the pedal resolution.  Ie set the maximum speed of the pedal. \
+ With the cruise control deactivated, you set the levels there.  E.g. 1 could be max 3 km/h.  The padal then reacts as a percentage, \
  i.e. 50% pedal travel corresponds to a maximum of 12 km/h, 6 km/h.
 
 ### Digital Handthrottle
- Digital hand throttle, without further ado, only has a decorative function - but together with
- eg RealismAddon_rpmAnimSpeeds(not a public mod until now) is then used to control the hydraulic and PTO performance, among other things.
- There is a special feature of the HST.
-
+ Digital hand throttle, without further ado, only has a decorative function - but together with \
+ eg RealismAddon_rpmAnimSpeeds(not a public mod until now) is then used to control the hydraulic and PTO performance, among other things. \
+ There is a special feature of the [HST](#Hydrostate-HST).
 
 ### Auto Diffs (VCA or EV requied)
- Automatic diff locks by steering angle and awd by speed in drivinglevel I. for fieldwork
- with additional automatic preselection from DL II. to DL I.
+ Automatic diff locks by steering angle and awd by speed in drivinglevel I. for fieldwork \
+ with additional automatic preselection from DL II. to DL I. \
  In a modern CVT config, the awd will active permanently and control by self. Just the Axle Difflock Automatic you can activate.
 
 ### Hydrostate HST
+If a vehicle is configured as HST, there are two hydraulic drive types that can be changed through the former driving ranges 1 & 2. \
+ Here you should decide which type of vehicle has - in reality a vehicle cannot have both. 
 
+ - **1** is the classic HST, where the foot pedal is usually designed like a rocker or there are two pedals left & right, each for backwards & forwards.
+ If you press the pedal for one direction of travel, the vehicle moves as a percentage of the pedal - but the engine speed remains unchanged (idle).
+ This means that the maximum speed is not reached.  The hand throttle must be used for this.  At 100% hand throttle, the travel speed can still be operated as a percentage because it is a hydraulic drive.
+ Furthermore, the front loader's performance depends on the hand throttle, i.e. the lower the engine speed - which is also the pump speed - the slower the hydraulic lifting cylinders move.  In addition, the heavier a front loader tool is and the heavier it is loaded, the lower the hand throttle is set, the lower the speed when lifting it.
+
+ - **2** is the newer version, which offers many, many other variations depending on the manufacturer - but I won't go into all of them.
+  In addition to a brake, there is usually only one accelerator pedal instead of two.  There is also a joystik or something similar with which you can set the forwards, backwards or neutral if necessary.  If you press the accelerator pedal, the engine speed regulates automatically and the vehicle accelerates to the percentage of the pedal being pressed.  Furthermore, the engine speed increases automatically as soon as the front loader is operated - as long as the accelerator pedal is pressed at least 0.001%.  At 0% pedal position, the hand throttle must still be used to ensure a minimum speed.  In reality it's a little different, but unfortunately it can't be implemented quite like that in the game mechanics.
+
+ Drive features: Either hydraulic motors are directly on/behind the wheels
+ or there is an HST transmission, which usually also takes over the AWD supply with a cardan shaft (if AWD is available).  The latter is more of a newer variant.
+ Older generation AWDs, especially articulated vehicles, use a hydraulic transmission at the front and rear.
+
+ The stepless acceleration ramps have a slightly different function on HST's!  \
+ The Hud then says "HySt" - but it can still be switched from 1 to 4.  \
+ For hydrostatic drives, these are the speed ranges 
+ - 4 fastest 
+ - 1 quickly 
+ - 2 slow 
+ - 3 slowest
 
 
 
@@ -84,6 +113,8 @@ Furthermore, there is now an acceleration ramp in 4 stages,
 ## Schaden und Überhitz System
 ### Motor zu kalt
 - Motor ist unter 65 °C zu kalt für Vollgas, max. weniger als U/min : 1,5 \
+  Vorsicht, zu hohe Motordrehzahlen bei kaltem Motor erhöhen den Verschleiß drastisch. \
+  Aufwärmen durch leichtes Gasgeben oder langsames Fahren, ohne die Drehzahl hoch zu treiben. \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
 
 ### Hoher Druck im Triebsatz, heizt sich auf
@@ -112,12 +143,19 @@ Furthermore, there is now an acceleration ramp in 4 stages,
 
 
 # CVT Fahr-Einstellungen
+
+### Motor Starten
+Bei Stufenlosen Fahrzeugen muß die Kupplung getreten werden, die separat belegt werden muß - also die selbe Eingabe, welche auch die normale Kupplung ist.
+Bei Hydrostatischer Konfiguration muß, wenn VCA aktiv ist, die Handbremse gezogen sein um den Motor starten zu können. \
+Außerdem darf das Handgas nicht hochgezogen sein, diese muß auf 0 sein.
+
 ### Fahrbereiche
 Es gibt 2 Fahrstufen, II. ist für Straßenfahrten, Transport und leichte Arbeiten gedacht. Stufe I. eher für schwere Feldarbeiten und schwere Transporte.
-Hierbei wird auch die Maximalgeschwindigkeit reduziert und das Drehmoment sorgt vorallem beim anfahren für mehr Schub.
-Für jede Stufe ist eine Tastenbelegung zu vergeben. Das wechseln der Fahrbereiche sollte im Stillstand geschehen,
-da auch hier Schäden entstehen können. *Kleiner Tipp, wenn ihr die Gruppenschaltungs-Tasten für hoch/runter nutzt,
-könnt ihr die selben Tasten für die Fahrstufen verwenden.
+Hierbei wird auch die Maximalgeschwindigkeit reduziert und das Drehmoment sorgt vorallem beim anfahren für mehr Schub. \
+Für jede Stufe ist eine Tastenbelegung zu vergeben. Das wechseln der Fahrbereiche sollte im Stillstand geschehen, \
+da auch hier Schäden entstehen können. *Kleiner Tipp, wenn ihr die Gruppenschaltungs-Tasten für hoch/runter nutzt, \
+könnt ihr die selben Tasten für die Fahrstufen verwenden. \
+Besonderheit bei der "modernen" Konfiguration ist, daß die Fahrbereiche geregelt werden.
 
 ### Beschleunigungs-Rampen
 Desweiteren gibt es nun eine Beschleunigungsrampe in 4 Stufen,
@@ -140,8 +178,8 @@ Mit deaktiviertem Tempomat, stellt man dort die Stufen ein. Bsp. 1 könnte max 3
 sprich 50% Pedalweg entspricht bei max 12 km/h, 6 km/h.
 
 ### Digitales Handgas
- Digitales Handgas, hat ohne weiteres nur eine Deko Funktion - jedoch zusammen mit z.B. RealismAddon_rpmAnimSpeeds(bisher kein öffentlicher Mod) wird damit dann u.a. die Hydraulik- und PTO-Leistung gesteuert.
- Eine Besonderheit gibt es beim HST.
+ Digitales Handgas, hat ohne weiteres nur eine Deko Funktion - jedoch zusammen mit z.B. RealismAddon_rpmAnimSpeeds(bisher kein öffentlicher Mod) wird damit dann u.a. die Hydraulik- und PTO-Leistung gesteuert. \
+ Eine Besonderheit gibt es beim [HST](#Hydrostat-HST-Antrieb).
 
 
 ### Auto Diffs (VCA oder EV benötigt)
@@ -149,17 +187,30 @@ sprich 50% Pedalweg entspricht bei max 12 km/h, 6 km/h.
  mit zusätzlicher automatischer Vorwahl in DL II. zu DL I.
  In einer modernen CVT-Konfiguration ist der Allradantrieb permanent aktiv und regelt sich selbst. Lediglich die Achsdifferenzialsperre-Automatik können Sie aktivieren.
 
-### Hydrostate HST
+### Hydrostat HST Antrieb
 Ist ein Fahrzeug als HST konfiguriert, so gibt es zwei hydraulische Antriebsarten die durch die ehemals Fahrbereiche 1 & 2 gewechselt werden können.
 Hier sollte entschieden werden, welche Art das Fahzeug besitzt - ein Fahrzeug kann in der Realität nicht beide haben. 
-- **2** ist die neuere Variante, die noch viele viele andere Variationen, je nach Hersteller bietet - auf alle gehe ich jedoch nicht ein.
- Hier gibt es neben einer Bremse meistens nur ein Fahrpedal anstatt zwei. Zudem gibt es einen Joystik oder ähnliches, mit dem man Vor, Zurück ggf. Neutral einstellen kann. Betätigt man das Fahrpedal, regelt sich die Motordrehzahl automatisch und das Fehrzeug beschleunigt auf die prozentuele Betätigung des Pedals. 
 
 - **1** ist der klassische HST, bei dem das Fußpedal meistens wie eine Wippe aufgebaut ist oder es gibt zwei Pedale links & rechts, jeweils für Rückwärts & Vorwärts.
 Betätigt man das Pedal für eine Fahrtrichtung, bewegt sich das Fahrzeug prozentual des Pedals - Die Motordrehzahl bleibt jedoch unverändert (Standgas).
 Das führt dazu, das die maximale Geschwindigkeit nicht erreicht wird. Dazu muß das Handgas genutzt werden. Bei 100% Handgas lässt sich die Fahrgeschwindigkeit immer noch prozentual bedienen, da es ein Hydraulischer Antrieb ist.
+Desweiteren wird der Frontlader bei Radlader abhänging vom Handgas in der Leistung, d.h. je niedriger die Motordrehzahl - die auch ebenso die Pumpendrehzahl ist - desto langsamer bewegen sich die Hydraulikhubzylinder. Dazu, desto schwerer ein Frontladertool ist und umso schwerer es beladen ist, sinkt die Drehzahl beim anheben, je niedriger das Handgas eingestellt ist.
+
+- **2** ist die neuere Variante, die noch viele viele andere Variationen, je nach Hersteller bietet - auf alle gehe ich jedoch nicht ein.
+ Hier gibt es neben einer Bremse meistens nur ein Fahrpedal anstatt zwei. Zudem gibt es einen Joystik oder ähnliches, mit dem man Vor, Zurück ggf. Neutral einstellen kann. Betätigt man das Fahrpedal, regelt sich die Motordrehzahl automatisch und das Fehrzeug beschleunigt auf die prozentuele Betätigung des Pedals. Desweiteren geht die Motordrehzahl automatisch hoch, sobald der Frontlader betätigt wird - solange das Fahrpedal min. 0.001% betätigt wird. Bei 0% Pedalstellung muß trotzdem das Handgas benutzt werde, um eine mindest Drehzahl zu gewährleisten. Real ist das etwas anders, lässt sich in der Spielmechanik leider nicht ganz so umsetzen.
 
 Antriebs-Merkmale: Entweder sind Hydromotoren direkt an / hinter den Rädern
 oder es gibt ein HST Getriebe, welches dann meistens auch mit einer Kardanwelle(wenn AWD vorhanden) die AWD Versorgung übernimmt. Letzteres ist eher die neuere Variante.
 Bei AWD der älteren Generation werden, besonders bei Knicklenkern, je vorne und hinten ein hydraulisches Getriebe eingesetzt.
-Desweiteren wird der Frontlader bei Radlader abhänging vom Handgas in der Leistung
+
+Die bei Stufenlosen Beschleunigungs-Rampen, haben eine kleine andere Funktion bei HST's! \
+Im Hud steht dann "HySt" - die aber immer noch von 1 bis 4 geschaltet werden können. \
+Diese sind Bei hydrostatischen Antrieben die Geschwindigkeitsbereiche, 
+- 4 schnellste 
+- 1 schnell 
+- 2 langsam 
+- 3 langsamste
+
+
+
+
