@@ -3,7 +3,7 @@
 
 ## Damage and Heat System
 ### Engine too cold
-- engine is under 65°C to cold for full throttle, max less than maxRpm : 1,5 \
+- engine is under 45°C to cold for full throttle, max less than maxRpm : 1,5 \
   Be careful, engine speeds that are too high when the engine is cold increase wear drastically.  \
    Warm up by slightly accelerating or driving slowly without increasing the speed. \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
@@ -112,7 +112,7 @@ If a vehicle is configured as HST, there are two hydraulic drive types that can 
 # deutsch
 ## Schaden und Überhitz System
 ### Motor zu kalt
-- Motor ist unter 65 °C zu kalt für Vollgas, max. weniger als U/min : 1,5 \
+- Motor ist unter 45 °C zu kalt für Vollgas, max. weniger als U/min : 1,5 \
   Vorsicht, zu hohe Motordrehzahlen bei kaltem Motor erhöhen den Verschleiß drastisch. \
   Aufwärmen durch leichtes Gasgeben oder langsames Fahren, ohne die Drehzahl hoch zu treiben. \
   ![grafik](https://github.com/s4t4n/FS22_CVT_Addon/assets/4678246/413e8480-29f3-4a3d-99fc-36be95314c77)
