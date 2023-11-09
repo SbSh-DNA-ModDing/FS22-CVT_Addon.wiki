@@ -2,6 +2,7 @@
 # english
 
 ## Damage and Heat System
+DashboradLive is requied to be active in MP!
 ### Engine too cold
 - engine is under 45°C to cold for full throttle, max less than maxRpm : 1,5 \
   Be careful, engine speeds that are too high when the engine is cold increase wear drastically.  \
@@ -105,12 +106,15 @@ If a vehicle is configured as HST, there are two hydraulic drive types that can 
 
 
 
+***
+
 
 
 
 
 # deutsch
 ## Schaden und Überhitz System
+DashboradLive muss im MP aktiv sein!
 ### Motor zu kalt
 - Motor ist unter 45 °C zu kalt für Vollgas, max. weniger als U/min : 1,5 \
   Vorsicht, zu hohe Motordrehzahlen bei kaltem Motor erhöhen den Verschleiß drastisch. \
