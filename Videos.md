@@ -1,3 +1,13 @@
+_*right-click and open video in new tab_
+### Trailer
+[![YouTube Video Views](https://img.shields.io/youtube/views/vG-v02E3n_4?logo=youtube&label=Trailer)](#)
+<div align="left">
+  <a href="https://www.youtube.com/watch?v=vG-v02E3n_4" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/vG-v02E3n_4/maxresdefault.jpg" width="800" alt="click or open in new tab to playback"></a>
+</div> 
+
+
+### Turorials
+
 [![YouTube Video Views](https://img.shields.io/youtube/views/lhM3yu9weCI?logo=youtube&label=Technical%20Tutorial%20-%20Teil%201)](#)
 _______________________________ [![YouTube Video Views](https://img.shields.io/youtube/views/pxxFl0TlcxY?logo=youtube&label=Technical%20Tutorial%20-%20Teil%202)](#)
 <div align="left">
@@ -7,7 +17,7 @@ _______________________________ [![YouTube Video Views](https://img.shields.io/y
 
 
 ***
-
+### Preview
 
 Erste preview by Randy (Cornhub)
 von Anfang des Jahres 2023
