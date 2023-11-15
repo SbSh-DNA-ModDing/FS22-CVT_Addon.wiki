@@ -17,6 +17,10 @@ _______________________________ [![YouTube Video Views](https://img.shields.io/y
 
 
 
+[![YouTube Video Views](https://img.shields.io/youtube/views/5iHgwzSCZ0w?logo=youtube&label=Hydraulik%20HST%20VS%20CVTaddon)](#)
+<div align="left">
+<a href="https://www.youtube.com/watch?v=5iHgwzSCZ0w" target="_blank" rel="noopener"> <img src="https://img.youtube.com/vi/5iHgwzSCZ0w/maxresdefault.jpg" width="400" alt="click or open in new tab to playback"></a>
+</div> 
 
 ***
 ### Preview
