@@ -100,9 +100,9 @@ Be careful, if the engine is still cold and you operate the front loader, the en
  The Hud then says "HySt" - but it can still be switched from 1 to 4.  \
  For hydrostatic drives, these are the speed ranges 
  - 4 fastest 
- - 1 quickly 
+ - 3 quickly 
  - 2 slow 
- - 3 slowest
+ - 1 slowest
 
 
 
@@ -213,9 +213,9 @@ Die bei Stufenlosen Beschleunigungs-Rampen, haben eine kleine andere Funktion be
 Im Hud steht dann "HySt" - die aber immer noch von 1 bis 4 geschaltet werden können. \
 Diese sind Bei hydrostatischen Antrieben die Geschwindigkeitsbereiche, 
 - 4 schnellste 
-- 1 schnell 
+- 3 schnell 
 - 2 langsam 
-- 3 langsamste
+- 1 langsamste
 
 
 
