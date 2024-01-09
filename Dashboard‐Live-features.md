@@ -15,7 +15,7 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 - forDBL_`autoDiffs` = Automatische Diffsperre und Allradautomatic
 - forDBL_`IPMactive` = Intelligent Power Management Aktiv
 - forDBL_`warnHeat` = Hitzewarnung / hoher Druck im Triebsatz
-- forDBL_`warnDamage` = Schadens-/Verschleiß-Warnung
+- forDBL_`warnDamage` = Schadens-/Verschleiß-Warnung (der Name ist verwirrend, es ist nicht der Schaden, sonder tatsächlich der Verschleiß des Getriebes)
 - forDBL_`critHeat` = Kritische Hitzewarnung
 - forDBL_`critDamage` = Kritische Schadenmeldung, Verschleiß hat stark zugesetzt oder ein Schaden könnte entstanden sein.
 - forDBL_`CVTdamage` = Verschleiß 0-100, (evtl. im Service-Menü)
