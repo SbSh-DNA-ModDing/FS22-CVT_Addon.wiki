@@ -5,13 +5,13 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 - forDBL_`drivinglevel` = Fahrbereiche
 - forDBL_`accramp` = Beschleunigungsrampen
 - forDBL_`brakeramp` = Bremsrampen
-- forDBL_`neutral` = Leerlauf
+- ~forDBL_`neutral` = Leerlauf~
 - forDBL_`tmspedal` = TMS Pedal Modus
 - forDBL_`tmspedalVmax` = Vmax des TMS Einstellung (Tempomat aus Anzeige)
 - forDBL_`pedalpercent` = Pedalstellung in %
 - forDBL_`tmspedalVmaxActual` =  Vmax der aktuellen Pedalstellung in rel. zu `tmspedalVmax`
 - forDBL_`digitalhandgasstep` = Handgasstufe
-- forDBL_`rpmrange` = RPM Range, max. Drehzahl
+- ~forDBL_`rpmrange` = RPM Range, max. Drehzahl~
 - forDBL_`autoDiffs` = Automatische Diffsperre und Allradautomatic
 - forDBL_`IPMactive` = Intelligent Power Management Aktiv
 - forDBL_`warnHeat` = Hitzewarnung / hoher Druck im Triebsatz
