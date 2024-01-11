@@ -20,7 +20,7 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 - forDBL_`critdamage` = Kritische Schadenmeldung, Verschleiß hat stark zugesetzt oder ein Schaden könnte entstanden sein.
 - forDBL_`cvtdamage` = Verschleiß 0-100, (evtl. im Service-Menü)
 - forDBL_`motorcoldlamp` = Zeigt an (0|1), solange der Motor noch zu kalt ist.
-- forDBL_`motorcanstart` = Zeigt an (0|1), ob der Motor gestartet werden kann. Wenn nicht, Kupplung, Handbremse nicht gedrückt/gezogen oder Handgas drin.
+- forDBL_`motorcanstart` = Zeigt an (0|1), ob der Motor gestartet werden kann. 0 wenn - Kupplung, Handbremse nicht gedrückt/gezogen oder Handgas drin.
 
 #### Brake Ramp 1 - 5
   - spec.forDBL_brakeramp = 0  -- off / 1-2 km/h vanilla lowBrakeForceSpeedLimit: 0.00027777777777778
