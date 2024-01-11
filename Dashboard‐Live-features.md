@@ -7,18 +7,19 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 - forDBL_`brakeramp` = Bremsrampen
 - ~forDBL_`neutral` = Leerlauf~
 - forDBL_`tmspedal` = TMS Pedal Modus
-- forDBL_`tmspedalVmax` = Vmax des TMS Einstellung (Tempomat aus Anzeige)
+- forDBL_`tmspedalvmax` = Vmax des TMS Einstellung (Tempomat aus Anzeige)
 - forDBL_`pedalpercent` = Pedalstellung in %
-- forDBL_`tmspedalVmaxActual` =  Vmax der aktuellen Pedalstellung in rel. zu `tmspedalVmax`
+- forDBL_`tmspedalvmaxactual` =  Vmax der aktuellen Pedalstellung in rel. zu `tmspedalVmax`
 - forDBL_`digitalhandgasstep` = Handgasstufe
 - ~forDBL_`rpmrange` = RPM Range, max. Drehzahl~
-- forDBL_`autoDiffs` = Automatische Diffsperre und Allradautomatic
-- forDBL_`IPMactive` = Intelligent Power Management Aktiv
-- forDBL_`warnHeat` = Hitzewarnung / hoher Druck im Triebsatz
-- forDBL_`warnDamage` = Schadens-/Verschleiß-Warnung (der Name ist verwirrend, es ist nicht der Schaden, sonder tatsächlich der Verschleiß des Getriebes)
-- forDBL_`critHeat` = Kritische Hitzewarnung
-- forDBL_`critDamage` = Kritische Schadenmeldung, Verschleiß hat stark zugesetzt oder ein Schaden könnte entstanden sein.
-- forDBL_`CVTdamage` = Verschleiß 0-100, (evtl. im Service-Menü)
+- forDBL_`autodiffs` = Automatische Diffsperre und Allradautomatic
+- forDBL_`ipmactive` = Intelligent Power Management Aktiv
+- forDBL_`warnheat` = Hitzewarnung / hoher Druck im Triebsatz
+- forDBL_`warndamage` = Schadens-/Verschleiß-Warnung (der Name ist verwirrend, es ist nicht der Schaden, sonder tatsächlich der Verschleiß des Getriebes)
+- forDBL_`critheat` = Kritische Hitzewarnung
+- forDBL_`critdamage` = Kritische Schadenmeldung, Verschleiß hat stark zugesetzt oder ein Schaden könnte entstanden sein.
+- forDBL_`cvtdamage` = Verschleiß 0-100, (evtl. im Service-Menü)
+- forDBL_`motorcoldlamp` = Zeigt an, solange der Motor noch zu kalt ist.
 
 #### Brake Ramp 1 - 5
   - spec.forDBL_brakeramp = 0  -- off / 1-2 km/h vanilla lowBrakeForceSpeedLimit: 0.00027777777777778
