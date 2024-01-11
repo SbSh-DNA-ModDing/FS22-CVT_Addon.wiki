@@ -18,7 +18,8 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 - forDBL_`warndamage` = Schadens-/Verschleiß-Warnung (der Name ist verwirrend, es ist nicht der Schaden, sonder tatsächlich der Verschleiß des Getriebes)
 - forDBL_`critheat` = Kritische Hitzewarnung
 - forDBL_`critdamage` = Kritische Schadenmeldung, Verschleiß hat stark zugesetzt oder ein Schaden könnte entstanden sein.
-- forDBL_`cvtdamage` = Verschleiß 0-100, (evtl. im Service-Menü)
+- ~forDBL_`cvtdamage` = Verschleiß 0-100, (evtl. im Service-Menü)~
+- forDBL_`cvtwear`    = Verschleiß 0-100, (evtl. im Service-Menü)
 - forDBL_`motorcoldlamp` = Zeigt an (0|1), solange der Motor noch zu kalt ist.
 - forDBL_`motorcanstart` = Zeigt an (0|1), ob der Motor gestartet werden kann. 0 wenn - Kupplung, Handbremse nicht gedrückt/gezogen oder Handgas drin.
 
