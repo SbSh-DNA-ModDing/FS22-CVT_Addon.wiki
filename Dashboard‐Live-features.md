@@ -50,20 +50,17 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 #### tms Pedalposition in %
   - spec.forDBL_pedalpercent = {0 - 1.0} -- 0% - 100%
 -- tms Pedal Resolution	means, the Vmax kmh when pedal in 100% position
-  - spec.forDBL_tmspedalVmax = XX.X -- km/h
+  - spec.forDBL_tmspedalvmax = XX.X -- km/h
 	
 #### Handgas
   - spec.forDBL_digitalhandgasstep = 0 -- off
   - spec.forDBL_digitalhandgasstep = 1-10 -- Handgas steps
 
-#### RPM Range Eco
-  - spec.forDBL_rpmrange = [max possible rpm] -- for eco mode
-
 #### Auto Diffs
-  - spec.forDBL_autoDiffs = 0 -- inactive
-  - spec.forDBL_autoDiffs = 1 -- preselcted, inactive
-  - spec.forDBL_autoDiffs = 2 -- active
+  - spec.forDBL_autodiffs = 0 -- inactive
+  - spec.forDBL_preautodiffs = 1/0 -- preselcted, inactive
+  - spec.forDBL_autodiffs = 0 -- active
 
 #### IPM Boost
-  - spec.forDBL_IPMactive = 0 -- off
-  - spec.forDBL_IPMactive = 1 -- active
+  - spec.forDBL_ipmactive = 0 -- off
+  - spec.forDBL_ipmactive = 1 -- active
