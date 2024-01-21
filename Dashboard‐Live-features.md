@@ -13,6 +13,7 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 - forDBL_`digitalhandgasstep` = Handgasstufe
 - ~forDBL_`rpmrange` = RPM Range, max. Drehzahl~
 - forDBL_`autodiffs` = Automatische Diffsperre und Allradautomatic
+- forDBL_`preautodiffs` = Vorwahl, Automatische Diffsperre und Allradautomatic
 - forDBL_`ipmactive` = Intelligent Power Management Aktiv
 - forDBL_`warnheat` = Hitzewarnung / hoher Druck im Triebsatz
 - forDBL_`warndamage` = Schadens-/Verschleiß-Warnung
