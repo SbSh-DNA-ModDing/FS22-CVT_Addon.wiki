@@ -33,7 +33,7 @@ DashboradLive is requied to be active in MP!
 - - - - - - - - [Go to Top](#Damage-and-Heat-System) 
 
 
-# Gearbox Settings
+## Gearbox Settings
 ### Start the motor
  In the case of continuously variable vehicles, the clutch must be pressed, which must be assigned separately - i.e. the same input as the normal clutch.
  In hydrostatic configuration, when VCA is active, the handbrake must be pulled in order to start the engine.
@@ -176,7 +176,7 @@ DashboradLive muss im MP aktiv sein!
 - - - - - - - - [nach oben](#Damage-and-Heat-System) 
 
 
-# CVT Fahr-Einstellungen
+## CVT Fahr-Einstellungen
 
 ### Motor Starten
 Bei Stufenlosen Fahrzeugen muß die Kupplung getreten werden, die separat belegt werden muß - also die selbe Eingabe, welche auch die normale Kupplung ist.
