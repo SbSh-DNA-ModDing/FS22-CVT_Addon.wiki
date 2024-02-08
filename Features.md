@@ -104,6 +104,35 @@ Be careful, if the engine is still cold and you operate the front loader, the en
  - 2 slow 
  - 1 slowest
 
+### Harvesters
+This configuration is common to most
+the right choice for modern threshers and shredders.
+Everything is very similar to the HST configuration,
+However, there is a road driving range and a field mode - driving ranges 1 and 2 represent
+this. In field mode it is also possible to use a corresponding input device,
+e.g. using a joystick that does not center itself as a driving lever.
+In addition, the vehicles can simply be started in this configuration.
+But be careful if the hand throttle is still turned on and the engine is not yet warm.
+As with the HST, the acceleration ramps also serve as speed ranges.
+
+
+### Manual transmission
+If a vehicle has a manual transmission,
+You can specify this here to use the engine warm-up function there.
+For vehicles that have several transmission variants to choose from in the shop,
+With these it is not possible to read out the gear type correctly.
+If the warm-up function is not desired on manual vehicles,
+select the No option.
+
+
+### Electric vehicles
+These vehicles do not need to warm up
+and have a different acceleration curve.
+With the driving ranges you have a slow and fast travel option.
+The ramps adjust the power of the battery,
+how much the traction motor has available at the same time.
+The higher, the more kWh is consumed.
+
 
 
 
@@ -218,5 +247,31 @@ Diese sind Bei hydrostatischen Antrieben die Geschwindigkeitsbereiche,
 - 1 langsamste
 
 
+### Erntemaschinen
+Diese Konfiguration ist bei den meisten
+moderneren Dreschern und Häckslern die richtige Wahl.
+Alles ist sehr ähnlich wie bei der HST Konfiguration,
+jedoch gibt es einen Straßenfahrten-Bereich und einen Feldmodus - die Fahrbereiche 1 und 2 stellen
+dieses dar. Im Feldmodus ist es auch möglich, eine entsprechendes Eingabegerät,
+z.B. einen Joystick der sich nicht zentriert, als Fahrhebel zu nutzen.
+Zudem können die Fahzeuge in dieser Konfiguration einfach so gestartet werden.
+Doch Vorsicht, wenn noch das Handgas aufgedreht ist und der Motor noch nicht warm ist.
+Die Beschleunigungsrampen dienen hier ebenfalls wie beim HST, als Geschwindigkeitsbereiche.
 
 
+### Manuelles Getriebe
+Wenn ein Fahrzeug ein manuelles Getriebe hat,
+kann man dies hier angeben, um die Motoraufwärmfunktion dort zu nutzen.
+Bei Fahrzeugen die mehrere Getriebe Varianten im Shop zur Auswahl haben,
+bei diesen ist es nicht möglich die Getriebeart korrekt auszulesen.
+Ist die Aufwärmfunktion bei manuellen Fahrzeugen nicht gewünscht,
+wähle die Option Nein aus.
+
+
+### Elektrofahrzeuge
+Diese Fahrzeuge müssen nicht warmlaufen
+und haben eine andere Beschleunigungskurve.
+Mit den Fahrbereichen hat man eine Langsam- und Schnellfahrt Option.
+Durch die Rampen wird die Power des Akkus eingestellt,
+wieviel der Fahrmotor gleichzeitig zur Verfügung bekommt.
+Je höher, desto mehr kwh wird auch verbraucht.
