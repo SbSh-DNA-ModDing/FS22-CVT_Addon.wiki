@@ -30,6 +30,17 @@ DashboradLive is requied to be active in MP!
 - Damage does not occur immediately, wear and tear increases first.  If a certain level is exceeded together with other factors, actual damage occurs, even total failure.  In reality, repairs of the gearbox or replacement are extremely expensive - so be careful. \
 
 
+### Engine warm-up for manual transmissions
+With manual transmissions,
+if it has not been deactivated in the shop,
+The engine also has to warm up first.
+There are 4 colors here,
+Blue - cold
+Green - ok
+Yellow, orange - ok, warm
+Red - too warm or too many revolutions when the engine is still cold.
+
+
 - - - - - - - - [Go to Top](#Damage-and-Heat-System) 
 
 
@@ -171,6 +182,17 @@ DashboradLive muss im MP aktiv sein!
 ### Verschleiß
 - Schäden entstehen nicht sofort, der Verschleiß nimmt zunächst zu.  Wird ein bestimmtes Maß zusammen mit anderen Faktoren überschritten,
  kommt es zu tatsächlichen Schäden bis hin zum Totalausfall.  In der Realität sind Reparaturen oder der Austausch des Getriebes extrem teuer – seien Sie also Vorsichtig. \
+
+
+### Motor Aufwärmen bei manuellen Getriebe
+Bei manuellen Getriebe,
+wenn es im Shop nicht deaktiviert wurde,
+muß sich der Motor ebenfalls erst aufwärmen.
+Hier gibt es 4 Farben,
+Blau - kalt
+Grün - ok
+Gelb, Orange - ok, warm
+Rot - zu warm oder zu viel Umdrehung wenn der Motor noch kalt ist.
 
 
 - - - - - - - - [nach oben](#Damage-and-Heat-System) 
