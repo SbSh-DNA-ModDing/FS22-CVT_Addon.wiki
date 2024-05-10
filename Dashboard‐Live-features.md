@@ -22,8 +22,8 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 - ~forDBL_`cvtdamage` = Verschleiß 0-100, (evtl. im Service-Menü)~ v1.0.0.0
 - forDBL_`cvtwear`    = Verschleiß 0-100, (evtl. im Service-Menü, v1.0.0.1 Getriebe-Zustand) Schaut euch gerne mal RDS an: [Link zum RDS Mod](https://github.com/Frvetz/FS22_RealisticDamageSystem)
 - forDBL_`motorcoldlamp` = Zeigt an (0|1), solange der Motor noch zu kalt ist. v1.0.0.1
-- forDBL_`motorcanstart` = Zeigt an (0|1), ob der Motor gestartet werden kann. 0 wenn - Kupplung, Handbremse nicht gedrückt/gezogen oder Handgas drin. v1.0.0.1
-- forDBL_`cvtclutch` = {float[0.10]} (0-100) - liefert den Kupplungswert in 0.1er Schritten, um z.B. das Pedal bei stufenlosen zu animieren.
+- forDBL_`motorcanstart` = Zeigt an (0|1), ob der Motor gestartet werden kann. 0 wenn - Kupplung, Handbremse nicht gedrückt/gezogen oder Handgas drin. ab v1.0.0.1
+- forDBL_`cvtclutch` = {float[0.10]} (0-100) - liefert den Kupplungswert in 0.1er Schritten, um z.B. das Pedal bei stufenlosen zu animieren. ab v1.0.0.1
 
 #### Brake Ramp 1 - 5
   - spec.forDBL_brakeramp = 0  -- off / 1-2 km/h vanilla lowBrakeForceSpeedLimit: 0.00027777777777778
