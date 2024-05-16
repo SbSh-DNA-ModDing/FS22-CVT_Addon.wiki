@@ -158,3 +158,6 @@ Die DBL command sollten immer ohne `spec.forDBL_` sein
 
 <dashboard valueType="cvt" cmd="motorcanstart" state="1" displayType="EMITTER" node="iconNode" baseColor="1 .1 .1 1" emitColor="GREEN" intensity="2" Groups="MOTOR_INACTIVE"/>
 ```
+#### Denkt bitte daran, daß ihr alle NODES anpassen müßt.
+
+Viel Spaß und geistreiches Kreativvmus ;)
